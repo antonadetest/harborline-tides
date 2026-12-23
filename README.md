@@ -6,3 +6,5 @@ Tide tables for the Harborline piers
 Questions: please open an issue.
 
 The tide data changes every six hours.
+
+Piers: North, South and West.
